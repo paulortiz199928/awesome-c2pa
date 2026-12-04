@@ -176,6 +176,7 @@ C2PA adds cryptographically signed metadata ("manifests") to media files contain
 
 - [Content Credentials Verify](https://contentcredentials.org/verify) - Official web tool for verifying C2PA content
 - [isGenAI C2PA checker](https://isgenai.com/tools/c2pa-checker) - Free web tool that reads C2PA manifests and reports cryptographic validation and signer trust as separate findings, alongside IPTC AI labels
+- [RealOrRender](https://github.com/ranchork123-bot/realorrender) - Free, open-source (MIT) local checker for images and PDFs that reads C2PA Content Credentials (signer, tool, whether they declare generative AI) and reports plain "no credentials found" otherwise. Also gives a low-confidence AI-likelihood score; its own first benchmark is published and weak.
 ---
 
 ## 📖 Learning Resources
