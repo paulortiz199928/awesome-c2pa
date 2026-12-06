@@ -175,6 +175,7 @@ C2PA adds cryptographically signed metadata ("manifests") to media files contain
 ## 🌐 Applications
 
 - [Content Credentials Verify](https://contentcredentials.org/verify) - Official web tool for verifying C2PA content
+- [Fennex](https://ptr6kmk4cf-ui.github.io/fennex/) - Free, MIT-licensed script and WordPress plugin that reads C2PA and IPTC AI labels in the visitor's browser and warns before labelled images and videos are shown (labels are read, not cryptographically verified)
 - [isGenAI C2PA checker](https://isgenai.com/tools/c2pa-checker) - Free web tool that reads C2PA manifests and reports cryptographic validation and signer trust as separate findings, alongside IPTC AI labels
 ---
 
