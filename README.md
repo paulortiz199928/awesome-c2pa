@@ -175,6 +175,7 @@ C2PA adds cryptographically signed metadata ("manifests") to media files contain
 ## 🌐 Applications
 
 - [Content Credentials Verify](https://contentcredentials.org/verify) - Official web tool for verifying C2PA content
+- [AURUM Art.50(2) Marking Readiness Pack](https://derbaroser-eng.github.io/art50-marking/) - Tests whether machine-readable AI-output labels (XMP/IPTC metadata) survive metadata stripping and re-encoding, with a CLI and an acceptance suite; a robustness check for provenance labels before they reach a verifier. MIT-licensed snippet, EUR 29 pack. Not legal advice.
 - [isGenAI C2PA checker](https://isgenai.com/tools/c2pa-checker) - Free web tool that reads C2PA manifests and reports cryptographic validation and signer trust as separate findings, alongside IPTC AI labels
 ---
 
