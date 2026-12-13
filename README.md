@@ -174,6 +174,7 @@ C2PA adds cryptographically signed metadata ("manifests") to media files contain
 
 ## 🌐 Applications
 
+- [C2PA Batch Checker](https://c2pacheck.pages.dev/) - Open-source client-side batch inspector for C2PA JUMBF/CBOR manifests, X.509 signers, and IPTC AI disclosures across multiple local media files or remote URLs, with CSV/JSON audit export ([GitHub](https://github.com/llzclm1/c2pa-batch-checker))
 - [Content Credentials Verify](https://contentcredentials.org/verify) - Official web tool for verifying C2PA content
 - [isGenAI C2PA checker](https://isgenai.com/tools/c2pa-checker) - Free web tool that reads C2PA manifests and reports cryptographic validation and signer trust as separate findings, alongside IPTC AI labels
 ---
