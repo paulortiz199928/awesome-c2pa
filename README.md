@@ -140,6 +140,8 @@ C2PA adds cryptographically signed metadata ("manifests") to media files contain
 
 ### Rust
 
+- [SuiteMark (c2pa-project-cli)](https://suitemark.dev) - Out-of-tree C2PA v2.x AI code provenance (org.suitemark.code.provenance via efs/notes/c2pa), NIST FIPS 204/205 PQC signing, and stdio MCP server (c2pa-mcp) without mutating source files or ASTs. ([Open Spec & Web Playground](https://suitemark.org))
+
 - [c2pa-rs](https://github.com/contentauth/c2pa-rs) - Official Rust SDK for creating and validating C2PA manifests. The reference implementation.
 
 ### JavaScript/TypeScript
